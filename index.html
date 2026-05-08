@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <title>Control Panel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Control Panel</h1>
+    <p id="net" hidden>Network unavailable</p>
+
+    <nav id="menu" aria-label="Launcher">
+      <button class="tile" data-url="grafana" type="button">
+        <i class="dot" aria-hidden="true"></i>
+        <span>Dashboard</span>
+      </button>
+      <button class="tile" data-url="info" type="button">
+        <i class="dot" aria-hidden="true"></i>
+        <span>Info Screen</span>
+      </button>
+    </nav>
+  </main>
+
+  <button id="back" type="button" hidden>&larr; Back to Menu</button>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

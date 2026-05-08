@@ -1,0 +1,14 @@
+services:
+  galaxy-desk:
+    build: .
+    image: galaxy-desk:raspi5
+    container_name: galaxy-desk
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    environment:
+      GRAFANA_URL: "http://GRAFANA_IP:3000"
+      INFO_SCREEN_URL: "http://INFO_SCREEN_IP"
+      STATUS_TIMEOUT_MS: "2000"
+      REFRESH_MS: "300000"
+      INACTIVITY_RELOAD_MS: "600000"
